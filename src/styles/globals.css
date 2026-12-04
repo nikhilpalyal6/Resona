@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #101612;
+  --bg-secondary: #18211B;
+  --bg-panel: #1D2921;
+  --bg-forest: #26362B;
+  --bg-inset: #0C110E;
+
+  --text-primary: #F3F0E6;
+  --text-secondary: #A8B2A4;
+  --text-muted: #59685B;
+
+  --accent: #A8D5A0;
+  --accent-bright: #C2E5AD;
+  --champagne: #D6B978;
+
+  --border: #39473B;
+  --border-subtle: #26362B;
+
+  --rec: #D4846A;
+
+  --font-display: 'Space Grotesk', 'Inter', -apple-system, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.studio-grid-bg {
+  background-color: var(--bg-inset);
+  background-image:
+    linear-gradient(to right, rgba(57, 71, 59, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 71, 59, 0.24) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.studio-stage-light {
+  background-image:
+    radial-gradient(60% 50% at 68% 36%, rgba(168, 213, 160, 0.08) 0%, transparent 72%),
+    radial-gradient(45% 45% at 22% 72%, rgba(214, 185, 120, 0.03) 0%, transparent 70%);
+}
+
+.studio-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,35 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.jwt_secret
+
+# Local SQLite prototype databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio storage contents (preserve directory structure via .gitkeep)
+storage/original_audio/*
+!storage/original_audio/.gitkeep
+storage/processed_audio/*
+!storage/processed_audio/.gitkeep
+storage/voice_profiles/*
+!storage/voice_profiles/.gitkeep
+storage/converted_audio/*
+!storage/converted_audio/.gitkeep
+storage/voices/*
+!storage/voices/.gitkeep
